@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>Bol Bijli</title>
+<style>
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}body{margin:0;font:26px/1.45 system-ui,sans-serif;color:#1b1b1b}
+.s{width:1280px;height:720px;padding:60px 80px;background:#fff8e7;page-break-after:always;position:relative}
+h1{font-size:64px;margin:0 0 12px}h2{font-size:44px;margin:0 0 24px;color:#b45309}
+ul{margin:0;padding-left:30px}li{margin:10px 0}
+.big{font-size:84px;font-weight:800;color:#d97706}
+.row{display:flex;gap:30px}.c{flex:1;background:#fff;border:2px solid #e5d9b6;border-radius:16px;padding:20px}
+.f{position:absolute;bottom:24px;right:40px;font-size:16px;opacity:.6}
+table{border-collapse:collapse;width:100%;font-size:22px}td,th{border-bottom:1px solid #e5d9b6;padding:8px;text-align:left}
+</style>
+<div class=s><h1>⚡ Bol Bijli</h1><p>Pay your electricity bill by speaking. In Hindi, Bhojpuri or Marathi.</p><p class=big>No typing. No app.</p><p>Theme: Public infrastructure and civic services</p></div>
+<div class=s><h2>The problem</h2><ul><li>Bill apps need English menus, typed consumer numbers and OTPs.</li><li>Shopkeepers charge extra fees.</li><li>An office visit costs half a day's wage.</li><li>A missed payment brings a disconnection notice.</li><li>Pain repeats twelve times a year.</li></ul></div>
+<div class=s><h2>Our users</h2><div class=row><div class=c><b>Farmers</b><br>Hands busy. Phone basic. Prefer a dialect.</div><div class=c><b>Daily-wage families</b><br>Cannot lose a day's pay to queues.</div><div class=c><b>Elderly villagers</b><br>Cannot read small text. Trust voices.</div></div><p>Bihar, Uttar Pradesh, Maharashtra. Tens of millions of rural connections. Pilot target: 100,000 households.</p></div>
+<div class=s><h2>How it works</h2><ul><li>Tap mic or call. Say name or last 4 digits.</li><li>Assistant reads account back. User confirms.</li><li>It reads amount and due date. "Haan, bharo."</li><li>UPI request to family phone, or spoken PIN.</li><li>Voice receipt, SMS, spoken reminder.</li></ul><p><b>Why voice first:</b> literacy, busy hands, basic phones, trust in a familiar dialect.</p></div>
+<div class=s><h2>Built to survive real conditions</h2><ul><li>Noise: asks again, then slows down and asks only yes or no.</li><li>Accents: fuzzy name matching. Reads back every name and amount.</li><li>Mixed languages: per-utterance language switch. Hinglish yes and no.</li><li>Safety: no charge without explicit yes. PIN never read back.</li></ul></div>
+<div class=s><h2>What it depends on</h2><table><tr><th>Dependency</th><th>Prototype</th><th>Production</th></tr><tr><td>Speech to text</td><td>Browser Web Speech API</td><td>Indic ASR (Bhashini or similar)</td></tr><tr><td>Voice output</td><td>Browser TTS</td><td>Indic neural TTS</td></tr><tr><td>Bill data</td><td>Mock accounts</td><td>DISCOM billing APIs</td></tr><tr><td>Payment</td><td>Mock UPI and PIN</td><td>BBPS and UPI</td></tr><tr><td>Channel</td><td>Web page</td><td>Toll-free IVR, WhatsApp voice</td></tr></table></div>
+<div class=s><h2>Launch plan</h2><ul><li>Weeks 1 to 4: test with real village speakers. Tune dialects.</li><li>Month 2: pilot with one DISCOM division and 10 villages. Human fallback line.</li><li>Month 4: add toll-free IVR and WhatsApp voice notes.</li><li>Month 6: scale to a district. Add water and gas bills.</li></ul><p><b>Success:</b> over 90% finish by voice alone. Late payments fall versus control villages.</p><p><b>Main risk:</b> recognition errors. Mitigation: read-backs, human handoff, real-speaker testing.</p></div>
