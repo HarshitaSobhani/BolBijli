@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bol Bijli</title>
+<style>
+:root{--bg:#fff8e7;--ink:#1b1b1b;--accent:#d97706;--ok:#15803d;--card:#fff;--line:#e5d9b6}
+@media (prefers-color-scheme:dark){:root{--bg:#141210;--ink:#f5efe0;--card:#1f1b17;--line:#3a332b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:16px}
+h1{margin:8px 0 0;font-size:28px}
+.sub{margin:0 0 12px;opacity:.75}
+.langs{display:flex;gap:8px;margin:8px 0}
+.langs button{font-size:22px;padding:14px 18px;border-radius:14px;border:3px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-width:96px}
+.langs button[aria-pressed=true]{border-color:var(--accent);background:var(--accent);color:#fff}
+#mic{width:170px;height:170px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:64px;cursor:pointer;margin:18px 0 8px;box-shadow:0 8px 24px #0003}
+#mic.on{background:var(--ok);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+#state{font-weight:700;min-height:28px}
+#say{width:100%;max-width:560px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px;font-size:24px;min-height:90px;margin:8px 0}
+#heard{width:100%;max-width:560px;opacity:.8;min-height:28px;margin-bottom:8px}
+#log{width:100%;max-width:560px;font-size:15px;opacity:.85}
+#log div{padding:4px 0;border-bottom:1px dashed var(--line)}
+.sms{width:100%;max-width:560px;background:#e8f5e9;color:#1b4332;border-radius:12px;padding:12px;margin:8px 0;display:none}
+#dbg{display:none;width:100%;max-width:560px;margin-top:8px}
+#dbg input{width:100%;padding:10px;font-size:16px}
+</style>
+</head>
+<body>
+<h1>⚡ Bol Bijli</h1>
+<p class="sub">बिजली बिल, बोलकर भरें</p>
+<div class="langs" role="group" aria-label="Language">
+  <button data-l="hi" aria-pressed="true">हिन्दी</button>
+  <button data-l="bho" aria-pressed="false">भोजपुरी</button>
+  <button data-l="mr" aria-pressed="false">मराठी</button>
+</div>
+<button id="mic" aria-label="Start or stop">🎤</button>
+<div id="state">Tap the mic</div>
+<div id="say"></div>
+<div id="heard"></div>
+<div class="sms" id="sms"></div>
+<div id="log"></div>
+<div id="dbg"><input id="dbgin" placeholder="Demo text input (use ?debug=1). Press Enter."></div>
+<script src="app.js"></script>
+</body>
+</html>

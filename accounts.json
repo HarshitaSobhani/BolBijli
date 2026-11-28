@@ -1,0 +1,7 @@
+[
+ {"id":"a1","name":"Ramesh Yadav","village":"Barauli, Bihar","consumerNo":"410230981","amount":840,"due":"15 December","pin":"1234","familyPhoneMasked":"98XXXXXX21","aliases":["ramesh","रमेश","yadav","यादव"]},
+ {"id":"a2","name":"Sunita Devi","village":"Rampur, Uttar Pradesh","consumerNo":"520771245","amount":415,"due":"12 December","pin":"4321","familyPhoneMasked":"97XXXXXX08","aliases":["sunita","सुनीता","सुनिता","devi","देवी"]},
+ {"id":"a3","name":"Ganpat Patil","village":"Shirur, Maharashtra","consumerNo":"630118567","amount":1260,"due":"18 December","pin":"2580","familyPhoneMasked":"99XXXXXX45","aliases":["ganpat","गणपत","patil","पाटील"]},
+ {"id":"a4","name":"Lakshmi Bai","village":"Jaunpur, Uttar Pradesh","consumerNo":"520998310","amount":290,"due":"10 December","pin":"1357","familyPhoneMasked":"96XXXXXX77","aliases":["lakshmi","laxmi","लक्ष्मी","bai","बाई"]},
+ {"id":"a5","name":"Arjun Mahto","village":"Gaya, Bihar","consumerNo":"410557702","amount":1030,"due":"20 December","pin":"9876","familyPhoneMasked":"94XXXXXX63","aliases":["arjun","अर्जुन","mahto","महतो"]}
+]
